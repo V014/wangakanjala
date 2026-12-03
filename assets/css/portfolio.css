@@ -785,6 +785,226 @@ p {
     font-size: clamp(33px, 4vw, 45px);
 }
 
+.pricing-list {
+    padding-bottom: 30px;
+}
+
+.pricing-section {
+    display: grid;
+    grid-template-columns: 0.68fr 1.32fr;
+    gap: 48px;
+    padding-block: 42px;
+    border-top: 1px solid var(--line);
+}
+
+.pricing-heading .eyebrow {
+    margin-bottom: 12px;
+}
+
+.pricing-heading h2 {
+    margin-bottom: 12px;
+    font-size: clamp(24px, 2.8vw, 34px);
+    font-weight: 600;
+    letter-spacing: -0.065em;
+    line-height: 1.12;
+}
+
+.pricing-heading > p:last-child,
+.price-tools,
+.price-note {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.pricing-heading > p:last-child {
+    max-width: 290px;
+    margin-bottom: 0;
+}
+
+.pricing-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.price-card {
+    padding: 21px;
+    border: 1px solid var(--line);
+    background: #fff;
+}
+
+.price-card-featured {
+    border-color: #d7ddc9;
+    background: #e9ece2;
+}
+
+.price-card-heading {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.price-label,
+.contact-card-index {
+    margin-bottom: 6px;
+    color: var(--accent-dark);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.price-card h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.04em;
+}
+
+.price {
+    flex: 0 0 auto;
+    margin: 0;
+    font-size: clamp(13px, 1.25vw, 17px);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    text-align: right;
+}
+
+.price-tools {
+    min-height: 39px;
+    margin: 9px 0 15px;
+}
+
+.price-card ul {
+    display: grid;
+    gap: 8px;
+    padding: 14px 0 0;
+    margin: 0;
+    border-top: 1px solid rgb(32 35 31 / 12%);
+    list-style: none;
+}
+
+.price-card li {
+    position: relative;
+    padding-left: 15px;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.price-card li::before {
+    position: absolute;
+    left: 0;
+    color: var(--accent-dark);
+    content: "✓";
+    font-weight: 700;
+}
+
+.price-note {
+    padding-top: 17px;
+    margin: 4px 0 0;
+    border-top: 1px solid var(--line);
+}
+
+.contact-details {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.contact-card {
+    display: flex;
+    min-height: 205px;
+    flex-direction: column;
+    align-items: start;
+    padding: 25px 26px;
+    background: #fff;
+}
+
+a.contact-card {
+    transition: background 180ms ease;
+}
+
+a.contact-card:hover {
+    background: var(--surface);
+}
+
+.contact-card + .contact-card {
+    border-left: 1px solid var(--line);
+}
+
+.contact-card-index {
+    margin-bottom: 24px;
+}
+
+.contact-card-value {
+    font-size: clamp(16px, 1.7vw, 21px);
+    font-weight: 600;
+    letter-spacing: -0.045em;
+    overflow-wrap: anywhere;
+}
+
+.contact-card-secondary {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.contact-card-secondary a {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.contact-card-action {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 18px;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.contact-card-action span {
+    color: var(--accent-dark);
+    font-size: 15px;
+}
+
+.contact-note {
+    padding-block: 91px 104px;
+}
+
+.contact-note > .eyebrow {
+    margin-bottom: 18px;
+}
+
+.contact-note-content {
+    display: grid;
+    align-items: end;
+    grid-template-columns: 1fr 0.7fr;
+    gap: 50px;
+}
+
+.contact-note h2 {
+    margin: 0;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 600;
+    letter-spacing: -0.075em;
+    line-height: 1.03;
+}
+
+.contact-note-content > div > p {
+    margin-bottom: 19px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.85;
+}
+
 @keyframes card-enter {
     from {
         opacity: 0.5;
@@ -828,6 +1048,11 @@ p {
     .project-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 38px 20px;
+    }
+
+    .pricing-section {
+        grid-template-columns: 1fr;
+        gap: 22px;
     }
 }
 
@@ -1076,6 +1301,64 @@ p {
 
     .project-card > p {
         max-width: 440px;
+    }
+
+    .pricing-section {
+        gap: 17px;
+        padding-block: 31px;
+    }
+
+    .pricing-options {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .price-card {
+        padding: 18px;
+    }
+
+    .price {
+        font-size: 15px;
+    }
+
+    .price-tools {
+        min-height: auto;
+        margin-bottom: 13px;
+    }
+
+    .contact-details {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        min-height: 175px;
+        padding: 21px;
+    }
+
+    .contact-card + .contact-card {
+        border-top: 1px solid var(--line);
+        border-left: 0;
+    }
+
+    .contact-card-index {
+        margin-bottom: 17px;
+    }
+
+    .contact-card-value {
+        font-size: 19px;
+    }
+
+    .contact-note {
+        padding-block: 69px 78px;
+    }
+
+    .contact-note-content {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .contact-note h2 {
+        font-size: 44px;
     }
 }
 
